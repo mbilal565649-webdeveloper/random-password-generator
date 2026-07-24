@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🔐Random Password Generator</h1>
+    </header>
+    <main>
+      <div class="password-card">
+        <h2>Generate Strong Password</h2>
+
+        <input type="text" id="password" placeholder="Your password" readonly />
+        <label>Password Length: <span id="lengthValue">12</span></label>
+
+        <input type="range" id="lengthSlider" min="6" max="20" value="12" />
+
+        <p id="strength">🟢 Strong Password</p>
+
+        <button id="generateBtn">Generate Password</button>
+
+        <button id="copyBtn">📋Copy Password</button>
+      </div>
+    </main>
+    <footer>
+      <p class="credit">Created by Muhammad Bilal</p>
+    </footer>
+
+    <div id="toast">✅ Password Copied!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
