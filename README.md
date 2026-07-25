@@ -12,7 +12,7 @@ A simple Random Password Generator built with HTML, CSS, and JavaScript.
 
 🚀 ## Live Demo
 
-(Add GitHub Pages link here)
+(https://mbilal565649-webdeveloper.github.io/random-password-generator/)
 
 👨‍💻 ## Author
 
